@@ -50,4 +50,7 @@ This is a rank given to a server, it is not used.
 Given to a person with over 10,000 subscribers on YouTube.
 
 ### Twitch
-Given to a person with over 10,000 followers on YouTube.
+Given to a person with over 5,000 followers on Twitch.
+
+### TikTok
+Given to a person with over 50,000 followers on TikTok.
