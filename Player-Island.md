@@ -60,3 +60,8 @@ Unless the machine is built to output energy, the machine requires energy to fun
 **Island Energy** refers to **banked** energy in the players island. When using a Machine that creates energy, it will send all energy created to the Island Energy for later use. You are able to withdrawal Island Energy from the Island at any time, which you can then sell. When using a machine that requires energy to function, the player can select 'Island Energy' and it will use the banked Energy created on the Island.
 ### Grid Energy
 **Grid Energy** is simply just Energy that is bought from the market for a base price. The energy is not yours and you are charged accordingly.
+# Island Storage
+You can store game items in the Island Storage. Located on the island.
+## Upgrading Island Storage
+By deafult there are 50 storage slots in Island Storage. There are 150 for CO-OPs.
+You can upgrade Island Storage using an Island Storage Blueprint, which can be purchased off NPC's.
