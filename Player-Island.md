@@ -62,6 +62,15 @@ Unless the machine is built to output energy, the machine requires energy to fun
 **Grid Energy** is simply just Energy that is bought from the market for a base price. The energy is not yours and you are charged accordingly.
 # Island Storage
 You can store game items in the Island Storage. Located on the island.
-## Upgrading Island Storage
-By deafult there are 50 storage slots in Island Storage. There are 150 for CO-OPs.
+By default there are 50 storage slots in Island Storage. There are 150 for CO-OPs.
 You can upgrade Island Storage using an Island Storage Blueprint, which can be purchased off NPC's.
+## Upgrading Island Storage
+* **Level 1 Blueprint** - 50 Items - $FREE
+* **Level 2 Blueprint** - 150 Items - ,000
+* **Level 3 Blueprint** - 500 Items - 0,000
+* **Level 4 Blueprint** - 1500 Items - 00,000
+* **Level 5 Blueprint** - 2500 Items - 00,000
+* **Level 6 Blueprint**  - 5000 Items - ,000,000
+* **Level 7 Blueprint** - 10,000 Items - ,000,000
+* **Level 8 Blueprint** - 30,000 Items - 5,000,000
+
