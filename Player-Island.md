@@ -66,11 +66,11 @@ By default there are 50 storage slots in Island Storage. There are 150 for CO-OP
 You can upgrade Island Storage using an Island Storage Blueprint, which can be purchased off NPC's.
 ## Upgrading Island Storage
 * **Level 1 Blueprint** - 50 Items - $FREE
-* **Level 2 Blueprint** - 150 Items - 1,000
-* **Level 3 Blueprint** - 500 Items - 10,000
-* **Level 4 Blueprint** - 1500 Items - 100,000
-* **Level 5 Blueprint** - 2500 Items - 500,000
-* **Level 6 Blueprint**  - 5000 Items - 1,000,000
-* **Level 7 Blueprint** - 10,000 Items - 10,000,000
-* **Level 8 Blueprint** - 30,000 Items - 50,000,000
+* **Level 2 Blueprint** - 150 Items - $1,000
+* **Level 3 Blueprint** - 500 Items - $10,000
+* **Level 4 Blueprint** - 1500 Items - $100,000
+* **Level 5 Blueprint** - 2500 Items - $500,000
+* **Level 6 Blueprint**  - 5000 Items - $1,000,000
+* **Level 7 Blueprint** - 10,000 Items - $10,000,000
+* **Level 8 Blueprint** - 30,000 Items - $50,000,000
 
